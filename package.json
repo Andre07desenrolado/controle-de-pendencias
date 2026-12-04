@@ -1,0 +1,14 @@
+{
+  "name": "controle-pendencias",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Controle de pendências de clientes — página estática na Vercel com dados no Supabase",
+  "scripts": {
+    "build": "node scripts/gerar-config.mjs",
+    "dev": "node scripts/gerar-config.mjs && npx --yes serve@14.2.4 public"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

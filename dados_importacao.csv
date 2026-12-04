@@ -1,0 +1,8 @@
+id,empresa,setor,prazo,situacao
+1,Empresa Alfa,Fiscal,2026-11-25,ABERTA
+2,Empresa Beta,Contabil,2026-12-05,ABERTA
+3,Empresa Gama,DP,2026-11-20,CONCLUIDA
+4,Empresa Delta,Fiscal,2026-11-30,ABERTA
+5,Empresa Epsilon,Contabil,2026-11-28,ABERTA
+2,Empresa Duplicada,Fiscal,2026-12-10,ABERTA
+6,Empresa Zeta,DP,2026-02-30,ABERTA

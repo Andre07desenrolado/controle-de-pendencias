@@ -1,0 +1,23 @@
+id;cliente;setor;descricao;responsavel;vencimento;situacao
+P001;Padaria Pão Dourado Ltda;Fiscal;Entrega da EFD-Contribuições de outubro;Marina Lopes;15/12/2026;Pendente
+P002;Auto Peças Rota Sul;Contábil;Conciliação bancária de novembro;Rafael Teixeira;28/11/2026;Pendente
+P003;Clínica Vida Plena;Pessoal;Folha de pagamento de novembro;Juliana Prado;05/12/2026;Pendente
+P004;Mercado Bom Preço;Fiscal;Apuração do ICMS de novembro;Marina Lopes;10/12/2026;Concluída
+P005;Construtora Alicerce;Societário;Alteração contratual - entrada de sócio;Bruno Carvalho;20/11/2026;Pendente
+P006;Studio Forma Design;Contábil;Fechamento do balancete trimestral;Rafael Teixeira;18/12/2026;Pendente
+P007;Transportadora Via Norte;Pessoal;Cálculo de rescisão de motorista;Juliana Prado;02/12/2026;Pendente
+P008;Farmácia Saúde Já;Fiscal;Retificação da DCTFWeb;Marina Lopes;31/02/2026;Pendente
+P009;Escola Pequeno Saber;Pessoal;Envio dos eventos do eSocial;Juliana Prado;07/12/2026;Concluída
+P010;Restaurante Sabor da Terra;Contábil;Classificação de notas de despesa;Rafael Teixeira;30/11/2026;Concluída
+P003;Clínica Vida Plena;Pessoal;Folha de pagamento de novembro;Juliana Prado;05/12/2026;Pendente
+P011;Oficina Mecânica Torque;Societário;Renovação do alvará de funcionamento;Bruno Carvalho;2026-13-05;Pendente
+P012;Pet Shop Amigo Fiel;Fiscal;Emissão de guias do Simples Nacional;Marina Lopes;2026-12-20;Pendente
+P013;Academia Corpo em Movimento;Contábil;Lançamento de receitas de novembro;Rafael Teixeira;12/01/2027;Pendente
+P014;Gráfica Impressão Rápida;Pessoal;Férias coletivas de dezembro;Juliana Prado;01/12/2026;Pendente
+P015;Imobiliária Casa Certa;Societário;Abertura de filial em Campinas;Bruno Carvalho;;Pendente
+P016;Loja Moda Bella;Fiscal;Conferência de notas de entrada;Marina Lopes;03/12/2026;Pendente
+P017;Distribuidora Água Pura;Contábil;Provisão do 13º salário;Rafael Teixeira;22/12/2026;Pendente
+P018;Laboratório Exame Fácil;Pessoal;Admissão de duas técnicas;Juliana Prado;09/12/2026;Pendente
+P019;Hotel Recanto Serrano;Societário;Atualização do cadastro na Junta Comercial;Bruno Carvalho;25/11/2026;Concluída
+P012;Pet Shop Amigo Fiel;Fiscal;Emissão de guias do Simples Nacional;Marina Lopes;20/12/2026;Pendente
+P020;Cafeteria Grão Nobre;Fiscal;Parcelamento de débitos estaduais;Marina Lopes;11/12/2026;Pendente
